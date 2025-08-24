@@ -1,0 +1,15 @@
+{
+  "name": "sit314",
+  "version": "1.0.0",
+  "description": "IoT data testing",
+  "main": "iotsensor.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Akashya Mann",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.18.0"
+  }
+}
